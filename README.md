@@ -113,13 +113,13 @@ Perfil híbrido **Ingeniería + Diseño**: entiendo cómo funcionan los bits en 
 Escribo regularmente en **[arthurolg.com](https://www.arthurolg.com/)** para ayudar a otros desarrolladores a escalar sus carreras:
 
 <!-- BLOG-ALG:START -->
+- [Qué es la paridad tarifaria hotelera y cómo comprobarla](https://www.arthurolg.com/article/marketing_paridad-tarifaria-hotelera-como-comprobarla/)
+- [Gemini 4, Claude 5 y GPT-6 con 20 dólares al mes: benchmarks, esfuerzo y dónde rinde cada modelo](https://www.arthurolg.com/article/technology_gemini-4-claude-5-gpt-6-comparativa-esfuerzo-suscripcion-20-dolares/)
 - [¿Por qué todo en Rust o Go? Eficiencia computacional vs. eficiencia de ingeniería en la era de la IA](https://www.arthurolg.com/article/technology_por-que-todo-rust-o-go-eficiencia-ingenieria-agentes-ia/)
 - [Presión Clara: Por Qué Construir Aplicaciones Offline y Sin Telemetría para Problemas Reales](https://www.arthurolg.com/article/technology_presion-clara-pwa-offline-herramientas-personales/)
 - [Rust y Go en el Desarrollo Agéntico: Del Side Project a la Supervivencia Operativa en la Empresa](https://www.arthurolg.com/article/technology_rust-go-desarrollo-agentico-side-projects-industria/)
 - [No Hackearon el Congelador: Hackearon el Panel que lo Controla desde Internet](https://www.arthurolg.com/article/technology_no-hackearon-el-congelador-paneles-ot-internet/)
 - [Panorama IA 2026: La Cadena de Valor, las Cifras del T3 y Qué es Real Frente al Ruido](https://www.arthurolg.com/article/technology_panorama-ia-2026-cadena-valor-cifras-hechos-cuellos-botella/)
-- [Tu agente de código guarda tus secretos en texto plano: 1,379 ya están en GitHub](https://www.arthurolg.com/article/technology_agente-codigo-secretos-texto-plano-settings-local-json/)
-- [Antes de elegir modelo, define qué significa terminar](https://www.arthurolg.com/article/technology_antes-de-elegir-modelo-define-que-significa-terminar/)
 <!-- BLOG-ALG:END -->
 
 ---
