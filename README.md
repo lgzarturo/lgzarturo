@@ -113,13 +113,13 @@ Perfil híbrido **Ingeniería + Diseño**: entiendo cómo funcionan los bits en 
 Escribo regularmente en **[arthurolg.com](https://www.arthurolg.com/)** para ayudar a otros desarrolladores a escalar sus carreras:
 
 <!-- BLOG-ALG:START -->
+- [Pequeños binarios en Rust y Go con MCP: productividad local y control total de tus datos](https://www.arthurolg.com/article/technology_pequenos-binarios-rust-go-mcp-productividad-local/)
 - [Avengers: Doomsday: espectáculo, fan service y falta de profundidad](https://www.arthurolg.com/article/avengers-doomsday-espectaculo-fan-service-profundidad/)
 - [Qué es la paridad tarifaria hotelera y cómo comprobarla](https://www.arthurolg.com/article/marketing_paridad-tarifaria-hotelera-como-comprobarla/)
 - [Gemini 4, Claude 5 y GPT-6 con 20 dólares al mes: benchmarks, esfuerzo y dónde rinde cada modelo](https://www.arthurolg.com/article/technology_gemini-4-claude-5-gpt-6-comparativa-esfuerzo-suscripcion-20-dolares/)
 - [¿Por qué todo en Rust o Go? Eficiencia computacional vs. eficiencia de ingeniería en la era de la IA](https://www.arthurolg.com/article/technology_por-que-todo-rust-o-go-eficiencia-ingenieria-agentes-ia/)
 - [Presión Clara: Por Qué Construir Aplicaciones Offline y Sin Telemetría para Problemas Reales](https://www.arthurolg.com/article/technology_presion-clara-pwa-offline-herramientas-personales/)
 - [Rust y Go en el Desarrollo Agéntico: Del Side Project a la Supervivencia Operativa en la Empresa](https://www.arthurolg.com/article/technology_rust-go-desarrollo-agentico-side-projects-industria/)
-- [No Hackearon el Congelador: Hackearon el Panel que lo Controla desde Internet](https://www.arthurolg.com/article/technology_no-hackearon-el-congelador-paneles-ot-internet/)
 <!-- BLOG-ALG:END -->
 
 ---
