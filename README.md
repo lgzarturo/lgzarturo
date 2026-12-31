@@ -113,13 +113,13 @@ Perfil híbrido **Ingeniería + Diseño**: entiendo cómo funcionan los bits en 
 Escribo regularmente en **[arthurolg.com](https://www.arthurolg.com/)** para ayudar a otros desarrolladores a escalar sus carreras:
 
 <!-- BLOG-ALG:START -->
+- [Harry Potter en HBO: la oportunidad de darle voz a quienes quedaron a la sombra del trío](https://www.arthurolg.com/article/harry-potter-serie-hbo-profundidad-personajes-secundarios/)
 - [Cómo estimar proyectos de software con datos empíricos, historial de Git e iteraciones de IA](https://www.arthurolg.com/article/programming_como-estimar-proyectos-software-datos-empiricos-git-ia/)
 - [Once leyes y principios para pensar mejor, estimar con realismo y no romper lo que funciona](https://www.arthurolg.com/article/programming_once-leyes-principios-trabajo-decisiones-software/)
 - [Volver a leer cómics de Marvel en español después de Avengers: Doomsday](https://www.arthurolg.com/article/leer-comics-marvel-espanol-despues-doomsday/)
 - [Pequeños binarios en Rust y Go con MCP: productividad local y control total de tus datos](https://www.arthurolg.com/article/technology_pequenos-binarios-rust-go-mcp-productividad-local/)
 - [Avengers: Doomsday: espectáculo, fan service y falta de profundidad](https://www.arthurolg.com/article/avengers-doomsday-espectaculo-fan-service-profundidad/)
 - [Qué es la paridad tarifaria hotelera y cómo comprobarla](https://www.arthurolg.com/article/marketing_paridad-tarifaria-hotelera-como-comprobarla/)
-- [Gemini 4, Claude 5 y GPT-6 con 20 dólares al mes: benchmarks, esfuerzo y dónde rinde cada modelo](https://www.arthurolg.com/article/technology_gemini-4-claude-5-gpt-6-comparativa-esfuerzo-suscripcion-20-dolares/)
 <!-- BLOG-ALG:END -->
 
 ---
